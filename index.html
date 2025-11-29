@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <form>
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="contact-name">
+                <span id="name-error"></span>
+            </div>
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" name="" placeholder="Enter Mail Id" id="contact-email">
+                <span id="email-error"></span>
+            </div>
+
+            <div class="input-group">
+                <label>Phone</label>
+                <input type="tel" name="" placeholder="Phone number" id="contact-phone">
+                <span id="phone-error"></span>   
+            </div>
+
+            <div class="input-group">
+                <label>Message</label>
+                <textarea rows="5" placeholder="Enter your Message" id="contact-message"></textarea>
+                <span id="message-error"></span>    
+            </div>
+
+            <button id="submit-btn">Submit</button>
+            <span id="submit-error"></span>
+        </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

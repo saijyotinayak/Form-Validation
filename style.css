@@ -1,0 +1,51 @@
+*{
+    border: 0px;
+    margin: 0px;
+    background-color: rgb(33, 33, 37);
+    color: white;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    
+}
+.input-group{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+
+
+}
+label{
+    display: flex;
+    justify-content: left;
+
+}
+.input-group>input,textarea{
+    border: 2px solid rgb(255, 255, 255);
+    
+}
+button{
+    color: red;
+    background-color: white;
+    display: block;
+    margin: 20px auto;
+}
+form{
+    border: 2px solid rgb(255, 255, 255);
+}
+
+.input-group>span{
+    color: red;
+}
+#submit-error{
+    color: red;
+}
+i{
+    color:rgb(128, 237, 120);
+}
+
